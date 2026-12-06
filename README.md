@@ -15,3 +15,4 @@ I'm an Information Systems student at SDU, learning Java and web development.
 ## 📫 Contacts:
 
 - Email: imangalikai19@gmail.com
+- LinkedIn: www.linkedin.com/in/imankai
